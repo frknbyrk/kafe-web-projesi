@@ -14,4 +14,7 @@ hisar kafe, kullanıcıların menüyü ve ürün fiyatlarını inceleyebileceği
 Projeyi bilgisayarınızda yerel olarak çalıştırmak için:
 1. Bu depoyu indirin veya klonlayın:
    ```bash
-   git clone [https://github.com/frknbyrk/kafe-web-projesi.git](https://github.com/frknbyrk/kafe-web-projesi.git)
+   git clone https://github.com/frknbyrk/kafe-web-projesi.git
+
+## Haftalık İlerleme Videoları
+- [İlerleme Videoları Klasörü (Google Drive)](https://drive.google.com/drive/folders/1iQG4Q8iKGct-qnbskra5fTscsic8_b1Z?usp=drive_link)
