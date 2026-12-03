@@ -26,17 +26,18 @@
                     <form class="iletisim-form">
                         <p>
                             <label>Adınız:</label><br>
-                            <input type="text" placeholder="Adınızı girin">
+                            <input type="text" id="ad" placeholder="Adınızı girin">
                         </p>
                         <p>
                             <label>E-posta Adresiniz:</label><br>
-                            <input type="email" placeholder="ornek@mail.com">
+                            <input type="email" id="eposta" placeholder="ornek@mail.com">
                         </p>
                         <p>
                             <label>Mesajınız:</label><br>
-                            <textarea rows="4" placeholder="Görüş veya öneriniz..."></textarea>
+                            <textarea id="mesaj" rows="4" placeholder="Görüş veya öneriniz..."></textarea>
                         </p>
-                        <button type="submit">Gönder</button>
+                        <button type="submit" class="ana-buton">Gönder</button>
+                        <p id="form-sonuc" style="font-weight: bold; margin-top: 12px;"></p>
                     </form>
                 </div>
 
@@ -50,5 +51,6 @@
         </main>
     </div>
 
+    <script src="script.js"></script>
 </body>
 </html>
